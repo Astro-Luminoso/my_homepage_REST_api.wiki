@@ -1,0 +1,1 @@
+This is about Rule of Repository
